@@ -7,8 +7,6 @@ dist/
 .claude/
 
 # secrets — ANTHROPIC_API_KEY lives here locally, Secrets Manager in prod
-.env
-.env.*
 !.env.example
 
 # interview material — repo is public, keep the brief out of git
@@ -34,3 +32,4 @@ override.tf.json
 *_override.tf
 Screenshot*.png
 terraform/lambda/*.zip
+config.bat
